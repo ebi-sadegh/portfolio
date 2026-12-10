@@ -3,7 +3,7 @@
 
   var LANG_KEY = "portfolio-lang";
   var VISIT_KEY = "portfolio-visited";
-  var lang = readStore(LANG_KEY) || "en";
+  var lang = readStore(LANG_KEY) || "fa";
   var dict = {};
   var typingTimer = null;
   var typingRun = 0;
